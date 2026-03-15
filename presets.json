@@ -1,0 +1,1246 @@
+{
+  "version": 5,
+  "presets": [
+    {
+      "id": "teal-orange",
+      "name": "Teal & Orange",
+      "category": "cinematic",
+      "description": "Hollywood blockbuster colour split — teal shadows against warm skin and golden highlights.",
+      "why": "The classic cinematic separation: cool backgrounds push warm subjects forward. Used in everything from Mad Max to Blade Runner 2049.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Cinematic Tone",
+          "adjustContrast": 1.15,
+          "adjustSaturation": 0.90,
+          "adjustHighlights": -0.10,
+          "adjustShadows": 0.15,
+          "adjustBlackPoint": 0.08,
+          "adjustClarity": 0.08
+        },
+        {
+          "action": "curves",
+          "label": "S-Curve Contrast",
+          "curveChannels": [
+            [0, 0.03, 0.25, 0.20, 0.5, 0.50, 0.75, 0.80, 1, 0.97],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Anchor Skin, Push Cool",
+          "hslHue": [0, 0.01, 0, 0, 0.05, 0.03, 0, 0],
+          "hslSaturation": [0.02, 0.05, 0, -0.10, 0.15, 0.10, -0.05, 0],
+          "hslLuminance": [0, 0.03, 0, -0.05, -0.08, -0.05, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Teal/Orange Split",
+          "gradingShadowHue": 195,
+          "gradingShadowSat": 0.35,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 35,
+          "gradingHighlightSat": 0.25,
+          "gradingHighlightBalance": 0.70,
+          "gradingBlending": 0.45
+        },
+        {
+          "action": "sharpen",
+          "label": "Detail",
+          "sharpenAmount": 0.80,
+          "sharpenRadius": 0.6
+        }
+      ]
+    },
+    {
+      "id": "teal-orange-soft",
+      "name": "Teal & Orange Soft",
+      "category": "cinematic",
+      "description": "A gentler take on the cinematic colour split — same palette, half the intensity.",
+      "why": "When the scene already has drama, the grade should whisper, not shout.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Soft Cinematic Tone",
+          "adjustContrast": 1.08,
+          "adjustSaturation": 0.95,
+          "adjustHighlights": -0.05,
+          "adjustShadows": 0.10,
+          "adjustBlackPoint": 0.04,
+          "adjustClarity": 0.04
+        },
+        {
+          "action": "curves",
+          "label": "Gentle S-Curve",
+          "curveChannels": [
+            [0, 0.02, 0.25, 0.23, 0.5, 0.50, 0.75, 0.77, 1, 0.98],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Anchor Skin, Slight Cool",
+          "hslHue": [0, 0.01, 0, 0, 0.03, 0.02, 0, 0],
+          "hslSaturation": [0.01, 0.03, 0, -0.05, 0.08, 0.05, -0.03, 0],
+          "hslLuminance": [0, 0.02, 0, -0.03, -0.04, -0.03, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Subtle Teal/Orange",
+          "gradingShadowHue": 195,
+          "gradingShadowSat": 0.18,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 35,
+          "gradingHighlightSat": 0.12,
+          "gradingHighlightBalance": 0.70,
+          "gradingBlending": 0.55
+        },
+        {
+          "action": "sharpen",
+          "label": "Detail",
+          "sharpenAmount": 0.60,
+          "sharpenRadius": 0.5
+        }
+      ]
+    },
+    {
+      "id": "dark-moody",
+      "name": "Dark & Moody",
+      "category": "cinematic",
+      "description": "Deep blacks, desaturated palette, and dramatic contrast for intense, brooding imagery.",
+      "why": "Strips away cheerfulness to reveal tension and weight. Every shadow is a secret, every highlight a revelation.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Dark Foundation",
+          "adjustExposure": -0.25,
+          "adjustContrast": 1.30,
+          "adjustSaturation": 0.75,
+          "adjustHighlights": -0.20,
+          "adjustShadows": -0.15,
+          "adjustBlackPoint": 0.20,
+          "adjustBrilliance": -0.10,
+          "adjustClarity": 0.12
+        },
+        {
+          "action": "curves",
+          "label": "Crushed S-Curve",
+          "curveChannels": [
+            [0, 0.05, 0.25, 0.15, 0.5, 0.48, 0.75, 0.78, 1, 0.95],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Muted Tones",
+          "hslHue": [0, 0, 0, 0, 0, 0, 0, 0],
+          "hslSaturation": [-0.05, -0.05, -0.10, -0.15, -0.10, -0.08, -0.10, -0.05],
+          "hslLuminance": [0, 0, 0, -0.08, -0.05, -0.05, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Cool Steel",
+          "gradingShadowHue": 220,
+          "gradingShadowSat": 0.20,
+          "gradingShadowBalance": 0.35,
+          "gradingHighlightHue": 40,
+          "gradingHighlightSat": 0.08,
+          "gradingHighlightBalance": 0.75,
+          "gradingBlending": 0.40
+        },
+        {
+          "action": "vignette",
+          "label": "Edge Darken",
+          "vignetteIntensity": 0.60,
+          "vignetteRadius": 0.70,
+          "vignetteFeather": 0.50
+        }
+      ]
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "category": "cinematic",
+      "description": "Deep blue-black shadows and extreme contrast for night scenes, neon-lit streets, and dramatic darkness.",
+      "why": "For when the darkness is the story. Every light source becomes a revelation against the void.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Night Foundation",
+          "adjustExposure": -0.35,
+          "adjustContrast": 1.35,
+          "adjustSaturation": 0.70,
+          "adjustHighlights": -0.25,
+          "adjustShadows": -0.20,
+          "adjustBlackPoint": 0.25,
+          "adjustClarity": 0.15
+        },
+        {
+          "action": "curves",
+          "label": "Deep Crush",
+          "curveChannels": [
+            [0, 0.03, 0.25, 0.12, 0.5, 0.45, 0.75, 0.76, 1, 0.93],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0.03, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Night Mute",
+          "hslHue": [0, 0, 0, 0, 0, 0.02, 0, 0],
+          "hslSaturation": [-0.08, -0.08, -0.12, -0.18, -0.05, 0.05, -0.05, -0.05],
+          "hslLuminance": [0, 0, 0, -0.10, -0.05, -0.03, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Deep Blue Wash",
+          "gradingShadowHue": 230,
+          "gradingShadowSat": 0.30,
+          "gradingShadowBalance": 0.38,
+          "gradingHighlightHue": 40,
+          "gradingHighlightSat": 0.05,
+          "gradingHighlightBalance": 0.78,
+          "gradingBlending": 0.35
+        },
+        {
+          "action": "vignette",
+          "label": "Heavy Vignette",
+          "vignetteIntensity": 0.80,
+          "vignetteRadius": 0.65,
+          "vignetteFeather": 0.45
+        }
+      ]
+    },
+    {
+      "id": "bright-airy",
+      "name": "Bright & Airy",
+      "category": "portrait",
+      "description": "Light, lifted tones with soft contrast and gentle warmth — open, breathable imagery.",
+      "why": "Removes visual weight so the subject floats in light. The look of a sunlit room with sheer curtains.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Lift & Soften",
+          "adjustExposure": 0.30,
+          "adjustContrast": 0.85,
+          "adjustSaturation": 0.90,
+          "adjustHighlights": -0.15,
+          "adjustShadows": 0.30,
+          "adjustBrilliance": 0.15,
+          "adjustWarmth": 0.05,
+          "adjustClarity": -0.05
+        },
+        {
+          "action": "curves",
+          "label": "Lifted Mids",
+          "curveChannels": [
+            [0, 0.06, 0.25, 0.30, 0.5, 0.55, 0.75, 0.78, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Gentle Colour",
+          "hslHue": [0, 0.01, 0, 0, 0, 0, 0, 0],
+          "hslSaturation": [0.03, 0.05, 0, 0.05, 0, -0.05, -0.05, 0],
+          "hslLuminance": [0, 0.05, 0.03, 0.05, 0, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Warm Glow",
+          "gradingShadowHue": 40,
+          "gradingShadowSat": 0.08,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 45,
+          "gradingHighlightSat": 0.06,
+          "gradingHighlightBalance": 0.70,
+          "gradingBlending": 0.60
+        },
+        {
+          "action": "sharpen",
+          "label": "Soft Detail",
+          "sharpenAmount": 0.50,
+          "sharpenRadius": 0.4
+        }
+      ]
+    },
+    {
+      "id": "warm-portrait",
+      "name": "Warm Portrait",
+      "category": "portrait",
+      "description": "Golden warmth, enhanced skin tones, and flattering contrast for people photography.",
+      "why": "Warm light makes people look alive. This preset finds the golden hour in every photo — skin glows, eyes catch light, and every face looks its best.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Warm Foundation",
+          "adjustExposure": 0.08,
+          "adjustContrast": 1.10,
+          "adjustSaturation": 1.08,
+          "adjustVibrancy": 0.15,
+          "adjustWarmth": 0.12,
+          "adjustHighlights": -0.08,
+          "adjustShadows": 0.10,
+          "adjustBrilliance": 0.10,
+          "adjustClarity": 0.05
+        },
+        {
+          "action": "curves",
+          "label": "Portrait Tone",
+          "curveChannels": [
+            [0, 0.02, 0.25, 0.25, 0.5, 0.52, 0.75, 0.77, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Skin Glow",
+          "hslHue": [0, 0.01, 0, 0, 0, 0, 0, 0],
+          "hslSaturation": [0.05, 0.08, 0, 0.05, 0, -0.05, 0, 0],
+          "hslLuminance": [0, 0.05, 0, 0.03, 0, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Golden Hour",
+          "gradingShadowHue": 25,
+          "gradingShadowSat": 0.12,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 40,
+          "gradingHighlightSat": 0.15,
+          "gradingHighlightBalance": 0.65,
+          "gradingBlending": 0.55
+        },
+        {
+          "action": "sharpen",
+          "label": "Portrait Detail",
+          "sharpenAmount": 0.60,
+          "sharpenRadius": 0.5
+        }
+      ]
+    },
+    {
+      "id": "cool-editorial",
+      "name": "Cool Editorial",
+      "category": "portrait",
+      "description": "Blue-shifted, desaturated, and precise — high-fashion editorial aesthetics for studio and street.",
+      "why": "Fashion photography strips away warmth to make structure, texture, and form the subject. Cool precision, not cosy comfort.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Editorial Base",
+          "adjustContrast": 1.12,
+          "adjustSaturation": 0.80,
+          "adjustVibrancy": -0.08,
+          "adjustWarmth": -0.12,
+          "adjustHighlights": -0.05,
+          "adjustShadows": 0.05,
+          "adjustClarity": 0.10
+        },
+        {
+          "action": "curves",
+          "label": "Precision Curve",
+          "curveChannels": [
+            [0, 0.02, 0.25, 0.22, 0.5, 0.50, 0.75, 0.78, 1, 0.98],
+            [0, 0, 0.5, 0.48, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0.02, 0.5, 0.52, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Fashion Mute",
+          "hslHue": [0, 0, 0, 0, 0, 0, 0, 0],
+          "hslSaturation": [-0.05, -0.05, -0.08, -0.12, 0.05, 0.05, -0.05, -0.05],
+          "hslLuminance": [0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Steel Blue",
+          "gradingShadowHue": 220,
+          "gradingShadowSat": 0.18,
+          "gradingShadowBalance": 0.32,
+          "gradingHighlightHue": 210,
+          "gradingHighlightSat": 0.08,
+          "gradingHighlightBalance": 0.72,
+          "gradingBlending": 0.45
+        },
+        {
+          "action": "sharpen",
+          "label": "Crisp Detail",
+          "sharpenAmount": 1.00,
+          "sharpenRadius": 0.5
+        }
+      ]
+    },
+    {
+      "id": "soft-glow",
+      "name": "Soft Glow",
+      "category": "portrait",
+      "description": "Dreamy soft focus with lifted tones and warm bloom — ethereal and intimate.",
+      "why": "For moments that should feel like a memory — soft at the edges, warm at the center, gentle everywhere.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Ethereal Lift",
+          "adjustExposure": 0.40,
+          "adjustContrast": 0.78,
+          "adjustSaturation": 0.85,
+          "adjustHighlights": -0.20,
+          "adjustShadows": 0.40,
+          "adjustBrilliance": 0.20,
+          "adjustWarmth": 0.10,
+          "adjustClarity": -0.12
+        },
+        {
+          "action": "curves",
+          "label": "Dream Lift",
+          "curveChannels": [
+            [0, 0.10, 0.25, 0.33, 0.5, 0.58, 0.75, 0.80, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Pastel Tones",
+          "hslHue": [0, 0.01, 0, 0, 0, 0, -0.02, 0],
+          "hslSaturation": [0.03, 0.05, 0, 0.03, -0.05, -0.08, -0.05, 0],
+          "hslLuminance": [0.02, 0.05, 0.03, 0.05, 0, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Warm Bloom",
+          "gradingShadowHue": 35,
+          "gradingShadowSat": 0.10,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 45,
+          "gradingHighlightSat": 0.10,
+          "gradingHighlightBalance": 0.65,
+          "gradingBlending": 0.65
+        },
+        {
+          "action": "grain",
+          "label": "Soft Texture",
+          "grainAmount": 0.15,
+          "grainSize": 0.30
+        }
+      ]
+    },
+    {
+      "id": "film-matte",
+      "name": "Film Matte",
+      "category": "film",
+      "description": "Lifted blacks, compressed highlights, and faded tones — the look of analog film stock with a soft matte finish.",
+      "why": "Film never hits pure black. By lifting the floor, every image gains that nostalgic, lived-in quality of a photograph found in a shoebox.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Film Base",
+          "adjustContrast": 0.90,
+          "adjustSaturation": 0.85,
+          "adjustVibrancy": -0.10,
+          "adjustHighlights": -0.10,
+          "adjustShadows": 0.10,
+          "adjustBrilliance": 0.08
+        },
+        {
+          "action": "curves",
+          "label": "Matte Curve",
+          "curveChannels": [
+            [0, 0.08, 0.25, 0.28, 0.5, 0.52, 0.75, 0.74, 1, 0.92],
+            [0, 0, 1, 1],
+            [0, 0.02, 1, 0.98],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Film Colour",
+          "hslHue": [0, 0.01, -0.02, 0.03, 0, 0, 0, 0],
+          "hslSaturation": [0, 0.03, 0, -0.10, -0.08, -0.05, -0.05, 0],
+          "hslLuminance": [0, 0.03, 0, 0.05, 0, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Vintage Tone",
+          "gradingShadowHue": 165,
+          "gradingShadowSat": 0.15,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 50,
+          "gradingHighlightSat": 0.12,
+          "gradingHighlightBalance": 0.68,
+          "gradingBlending": 0.50
+        },
+        {
+          "action": "grain",
+          "label": "Film Grain",
+          "grainAmount": 0.30,
+          "grainSize": 0.25
+        }
+      ]
+    },
+    {
+      "id": "kodak-gold",
+      "name": "Kodak Gold",
+      "category": "film",
+      "description": "Warm, golden tones with lifted blacks and a nostalgic glow — the spirit of Kodak Gold 200.",
+      "why": "The colour of every summer holiday photograph from the 1990s. Warm, forgiving, and honest.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Gold Base",
+          "adjustContrast": 0.92,
+          "adjustSaturation": 0.95,
+          "adjustVibrancy": 0.08,
+          "adjustWarmth": 0.15,
+          "adjustHighlights": -0.08,
+          "adjustShadows": 0.12,
+          "adjustBrilliance": 0.10
+        },
+        {
+          "action": "curves",
+          "label": "Gold Matte",
+          "curveChannels": [
+            [0, 0.06, 0.25, 0.27, 0.5, 0.53, 0.75, 0.76, 1, 0.94],
+            [0, 0.01, 0.5, 0.52, 1, 1],
+            [0, 0, 0.5, 0.50, 1, 0.98],
+            [0, 0, 0.5, 0.47, 1, 0.95]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Warm Film",
+          "hslHue": [0, 0.02, -0.02, 0.03, 0, 0, 0, 0],
+          "hslSaturation": [0.03, 0.08, 0.05, -0.05, -0.08, -0.08, -0.05, 0],
+          "hslLuminance": [0, 0.05, 0.03, 0.03, 0, -0.03, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Warm Nostalgia",
+          "gradingShadowHue": 30,
+          "gradingShadowSat": 0.12,
+          "gradingShadowBalance": 0.28,
+          "gradingHighlightHue": 45,
+          "gradingHighlightSat": 0.15,
+          "gradingHighlightBalance": 0.65,
+          "gradingBlending": 0.55
+        },
+        {
+          "action": "grain",
+          "label": "Film Grain",
+          "grainAmount": 0.35,
+          "grainSize": 0.30
+        }
+      ]
+    },
+    {
+      "id": "fuji-pro",
+      "name": "Fuji Pro",
+      "category": "film",
+      "description": "Cool greens, pastel shadows, and medium contrast — the understated elegance of Fuji Pro 400H.",
+      "why": "The film that made wedding photographers fall in love with daylight. Clean, cool, and effortlessly graceful.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Fuji Base",
+          "adjustContrast": 0.88,
+          "adjustSaturation": 0.88,
+          "adjustVibrancy": 0.05,
+          "adjustWarmth": -0.05,
+          "adjustHighlights": -0.08,
+          "adjustShadows": 0.15,
+          "adjustBrilliance": 0.10
+        },
+        {
+          "action": "curves",
+          "label": "Fuji Tone",
+          "curveChannels": [
+            [0, 0.05, 0.25, 0.27, 0.5, 0.52, 0.75, 0.75, 1, 0.94],
+            [0, 0, 1, 0.98],
+            [0, 0.02, 0.5, 0.52, 1, 1],
+            [0, 0.02, 0.5, 0.50, 1, 0.97]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Fuji Palette",
+          "hslHue": [0, 0, 0, 0.04, 0.03, 0, -0.03, 0],
+          "hslSaturation": [0, 0, -0.05, 0.08, 0.05, -0.05, -0.05, 0],
+          "hslLuminance": [0, 0.03, 0, 0.05, 0.03, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Cool Pastel",
+          "gradingShadowHue": 280,
+          "gradingShadowSat": 0.08,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 160,
+          "gradingHighlightSat": 0.06,
+          "gradingHighlightBalance": 0.68,
+          "gradingBlending": 0.55
+        },
+        {
+          "action": "grain",
+          "label": "Fine Grain",
+          "grainAmount": 0.25,
+          "grainSize": 0.20
+        }
+      ]
+    },
+    {
+      "id": "portra-400",
+      "name": "Portra 400",
+      "category": "film",
+      "description": "Neutral with warm shadows and beautiful skin — the gold standard portrait film emulation.",
+      "why": "Portra does one thing better than any other film: it makes people look like themselves, only better.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Portra Base",
+          "adjustContrast": 0.95,
+          "adjustSaturation": 0.92,
+          "adjustVibrancy": 0.08,
+          "adjustWarmth": 0.05,
+          "adjustHighlights": -0.05,
+          "adjustShadows": 0.08,
+          "adjustBrilliance": 0.06
+        },
+        {
+          "action": "curves",
+          "label": "Portra Curve",
+          "curveChannels": [
+            [0, 0.04, 0.25, 0.26, 0.5, 0.52, 0.75, 0.76, 1, 0.96],
+            [0, 0.01, 1, 1],
+            [0, 0, 1, 0.99],
+            [0, 0, 1, 0.97]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Portra Skin",
+          "hslHue": [0, 0.01, 0, 0, 0, 0, 0, 0],
+          "hslSaturation": [0.04, 0.06, 0, -0.03, -0.05, -0.05, -0.03, 0],
+          "hslLuminance": [0, 0.04, 0, 0.03, 0, -0.02, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Warm Neutral",
+          "gradingShadowHue": 35,
+          "gradingShadowSat": 0.08,
+          "gradingShadowBalance": 0.28,
+          "gradingHighlightHue": 45,
+          "gradingHighlightSat": 0.05,
+          "gradingHighlightBalance": 0.70,
+          "gradingBlending": 0.55
+        },
+        {
+          "action": "grain",
+          "label": "Medium Grain",
+          "grainAmount": 0.28,
+          "grainSize": 0.25
+        }
+      ]
+    },
+    {
+      "id": "clean-commercial",
+      "name": "Clean Commercial",
+      "category": "landscape",
+      "description": "Neutral, punchy, and clean — professional-grade polish without creative bias.",
+      "why": "Sometimes the best edit is invisible. Proper exposure, true colours, and enough contrast to command attention without stealing it.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Clean Base",
+          "adjustExposure": 0.05,
+          "adjustContrast": 1.08,
+          "adjustSaturation": 1.05,
+          "adjustVibrancy": 0.12,
+          "adjustHighlights": -0.10,
+          "adjustShadows": 0.12,
+          "adjustBrilliance": 0.08,
+          "adjustClarity": 0.08,
+          "adjustDehaze": 0.05
+        },
+        {
+          "action": "curves",
+          "label": "Clean Contrast",
+          "curveChannels": [
+            [0, 0, 0.25, 0.23, 0.5, 0.50, 0.75, 0.77, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "True Colour",
+          "hslHue": [0, 0, 0, 0, 0, 0, 0, 0],
+          "hslSaturation": [0.02, 0.03, 0, 0.08, 0.05, 0.05, 0, 0],
+          "hslLuminance": [0, 0, 0, 0.03, 0.02, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Neutral Balance",
+          "gradingShadowHue": 220,
+          "gradingShadowSat": 0.04,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 40,
+          "gradingHighlightSat": 0.03,
+          "gradingHighlightBalance": 0.70,
+          "gradingBlending": 0.50
+        },
+        {
+          "action": "sharpen",
+          "label": "Professional Detail",
+          "sharpenAmount": 0.90,
+          "sharpenRadius": 0.5
+        }
+      ]
+    },
+    {
+      "id": "golden-landscape",
+      "name": "Golden Landscape",
+      "category": "landscape",
+      "description": "Warm golden light with vivid greens and deep sky blues — sunrise and sunset specialist.",
+      "why": "The landscape at golden hour is already perfect. This preset makes sure the camera agrees with your eyes.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Golden Base",
+          "adjustExposure": 0.05,
+          "adjustContrast": 1.12,
+          "adjustSaturation": 1.10,
+          "adjustVibrancy": 0.20,
+          "adjustWarmth": 0.10,
+          "adjustHighlights": -0.12,
+          "adjustShadows": 0.15,
+          "adjustBrilliance": 0.10,
+          "adjustClarity": 0.10,
+          "adjustDehaze": 0.08
+        },
+        {
+          "action": "curves",
+          "label": "Landscape Punch",
+          "curveChannels": [
+            [0, 0, 0.25, 0.22, 0.5, 0.50, 0.75, 0.78, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Nature Vivid",
+          "hslHue": [0, 0.01, 0, -0.03, 0, 0, 0, 0],
+          "hslSaturation": [0, 0.05, 0.03, 0.15, 0.10, 0.12, 0, 0],
+          "hslLuminance": [0, 0.03, 0, 0.05, 0, -0.05, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Sunset Warmth",
+          "gradingShadowHue": 25,
+          "gradingShadowSat": 0.10,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 40,
+          "gradingHighlightSat": 0.12,
+          "gradingHighlightBalance": 0.68,
+          "gradingBlending": 0.55
+        },
+        {
+          "action": "sharpen",
+          "label": "Landscape Detail",
+          "sharpenAmount": 1.00,
+          "sharpenRadius": 0.6
+        }
+      ]
+    },
+    {
+      "id": "forest-fog",
+      "name": "Forest & Fog",
+      "category": "landscape",
+      "description": "Misty, desaturated tones with lifted shadows and cool greens — overcast and moody landscapes.",
+      "why": "Not all landscapes are sunny. This preset honours the quiet beauty of fog, drizzle, and grey skies.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Misty Base",
+          "adjustContrast": 0.88,
+          "adjustSaturation": 0.80,
+          "adjustVibrancy": -0.05,
+          "adjustWarmth": -0.05,
+          "adjustHighlights": -0.10,
+          "adjustShadows": 0.20,
+          "adjustBrilliance": 0.12,
+          "adjustClarity": 0.05,
+          "adjustDehaze": -0.05
+        },
+        {
+          "action": "curves",
+          "label": "Fog Lift",
+          "curveChannels": [
+            [0, 0.08, 0.25, 0.28, 0.5, 0.52, 0.75, 0.75, 1, 0.95],
+            [0, 0, 1, 1],
+            [0, 0.01, 1, 1],
+            [0, 0.02, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Muted Nature",
+          "hslHue": [0, 0, 0, 0.04, 0, 0, 0, 0],
+          "hslSaturation": [0, 0, -0.05, -0.08, -0.05, -0.05, -0.05, 0],
+          "hslLuminance": [0, 0, 0, 0.05, 0.03, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Cool Forest",
+          "gradingShadowHue": 165,
+          "gradingShadowSat": 0.10,
+          "gradingShadowBalance": 0.32,
+          "gradingHighlightHue": 200,
+          "gradingHighlightSat": 0.06,
+          "gradingHighlightBalance": 0.70,
+          "gradingBlending": 0.55
+        },
+        {
+          "action": "grain",
+          "label": "Atmospheric Grain",
+          "grainAmount": 0.20,
+          "grainSize": 0.35
+        }
+      ]
+    },
+    {
+      "id": "vivid-landscape",
+      "name": "Vivid Landscape",
+      "category": "landscape",
+      "description": "Maximum colour punch with boosted greens, deep blues, and vivid earth tones — calendar photography.",
+      "why": "For landscapes that should make someone book a flight. Every colour dialled to its most compelling.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Vivid Punch",
+          "adjustExposure": 0.05,
+          "adjustContrast": 1.15,
+          "adjustSaturation": 1.18,
+          "adjustVibrancy": 0.30,
+          "adjustHighlights": -0.15,
+          "adjustShadows": 0.10,
+          "adjustBrilliance": 0.08,
+          "adjustClarity": 0.12,
+          "adjustDehaze": 0.12
+        },
+        {
+          "action": "curves",
+          "label": "Vivid Contrast",
+          "curveChannels": [
+            [0, 0, 0.25, 0.20, 0.5, 0.50, 0.75, 0.80, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Colour Boost",
+          "hslHue": [0, 0, -0.02, -0.03, 0, 0, 0, 0],
+          "hslSaturation": [0.05, 0.05, 0.05, 0.20, 0.15, 0.15, 0.05, 0],
+          "hslLuminance": [0, 0, 0, 0.05, 0, -0.05, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Natural Vivid",
+          "gradingShadowHue": 210,
+          "gradingShadowSat": 0.06,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 40,
+          "gradingHighlightSat": 0.05,
+          "gradingHighlightBalance": 0.70,
+          "gradingBlending": 0.50
+        },
+        {
+          "action": "sharpen",
+          "label": "Sharp Detail",
+          "sharpenAmount": 1.10,
+          "sharpenRadius": 0.6
+        }
+      ]
+    },
+    {
+      "id": "urban-contrast",
+      "name": "Urban Contrast",
+      "category": "creative",
+      "description": "High-punch, gritty tones with strong clarity and desaturated palette — built for concrete and steel.",
+      "why": "The city does not whisper. This preset gives images the weight of asphalt and the edge of broken glass.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Urban Punch",
+          "adjustContrast": 1.25,
+          "adjustSaturation": 0.82,
+          "adjustVibrancy": 0.10,
+          "adjustHighlights": -0.15,
+          "adjustShadows": -0.10,
+          "adjustBlackPoint": 0.15,
+          "adjustBrilliance": -0.05,
+          "adjustClarity": 0.20,
+          "adjustDehaze": 0.10
+        },
+        {
+          "action": "curves",
+          "label": "Hard S-Curve",
+          "curveChannels": [
+            [0, 0.02, 0.25, 0.18, 0.5, 0.50, 0.75, 0.82, 1, 0.98],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Desaturated Grit",
+          "hslHue": [0, 0, 0, 0, 0, 0, 0, 0],
+          "hslSaturation": [-0.08, -0.05, -0.10, -0.15, -0.08, -0.05, -0.05, -0.05],
+          "hslLuminance": [0, 0, 0, -0.05, 0, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Cold Concrete",
+          "gradingShadowHue": 215,
+          "gradingShadowSat": 0.12,
+          "gradingShadowBalance": 0.35,
+          "gradingHighlightHue": 45,
+          "gradingHighlightSat": 0.06,
+          "gradingHighlightBalance": 0.72,
+          "gradingBlending": 0.35
+        },
+        {
+          "action": "sharpen",
+          "label": "Texture",
+          "sharpenAmount": 1.20,
+          "sharpenRadius": 0.7
+        }
+      ]
+    },
+    {
+      "id": "neon-nights",
+      "name": "Neon Nights",
+      "category": "creative",
+      "description": "Vibrant neon palette with purple shadows and warm highlights — cyberpunk urban aesthetics.",
+      "why": "For the city that never sleeps. Neon signs, wet streets, and the electric pulse of midnight colour.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Neon Base",
+          "adjustExposure": -0.10,
+          "adjustContrast": 1.20,
+          "adjustSaturation": 1.15,
+          "adjustVibrancy": 0.20,
+          "adjustHighlights": -0.10,
+          "adjustShadows": 0.05,
+          "adjustBlackPoint": 0.12,
+          "adjustClarity": 0.10
+        },
+        {
+          "action": "curves",
+          "label": "Neon Contrast",
+          "curveChannels": [
+            [0, 0.04, 0.25, 0.18, 0.5, 0.50, 0.75, 0.80, 1, 0.96],
+            [0, 0, 1, 1],
+            [0, 0, 0.5, 0.48, 1, 1],
+            [0, 0.03, 0.5, 0.52, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Neon Colour",
+          "hslHue": [0, 0, 0, 0, 0.05, 0.03, 0.03, 0.02],
+          "hslSaturation": [0.05, 0.03, 0, 0, 0.10, 0.12, 0.15, 0.10],
+          "hslLuminance": [0, 0, 0, 0, 0.05, 0, 0.05, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Purple/Warm",
+          "gradingShadowHue": 270,
+          "gradingShadowSat": 0.25,
+          "gradingShadowBalance": 0.35,
+          "gradingHighlightHue": 35,
+          "gradingHighlightSat": 0.15,
+          "gradingHighlightBalance": 0.70,
+          "gradingBlending": 0.40
+        },
+        {
+          "action": "vignette",
+          "label": "Street Vignette",
+          "vignetteIntensity": 0.55,
+          "vignetteRadius": 0.70,
+          "vignetteFeather": 0.50
+        }
+      ]
+    },
+    {
+      "id": "faded-vintage",
+      "name": "Faded Vintage",
+      "category": "creative",
+      "description": "Heavily faded with pastel tones and a dreamy warmth — the look of a sun-bleached photograph.",
+      "why": "Time softens everything. This preset ages a photograph 30 years in a single click — faded, warm, and beautiful.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Faded Base",
+          "adjustContrast": 0.82,
+          "adjustSaturation": 0.75,
+          "adjustVibrancy": -0.10,
+          "adjustWarmth": 0.08,
+          "adjustHighlights": -0.12,
+          "adjustShadows": 0.25,
+          "adjustBrilliance": 0.15
+        },
+        {
+          "action": "curves",
+          "label": "Heavy Fade",
+          "curveChannels": [
+            [0, 0.12, 0.25, 0.30, 0.5, 0.53, 0.75, 0.73, 1, 0.88],
+            [0, 0.03, 1, 0.97],
+            [0, 0.01, 1, 0.98],
+            [0, 0, 1, 0.95]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Pastel Wash",
+          "hslHue": [0, 0.02, -0.03, 0.04, 0, -0.03, -0.03, 0],
+          "hslSaturation": [-0.08, -0.05, -0.08, -0.10, -0.10, -0.10, -0.05, -0.05],
+          "hslLuminance": [0.03, 0.05, 0.03, 0.05, 0, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Pastel Grading",
+          "gradingShadowHue": 250,
+          "gradingShadowSat": 0.12,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 50,
+          "gradingHighlightSat": 0.15,
+          "gradingHighlightBalance": 0.65,
+          "gradingBlending": 0.60
+        },
+        {
+          "action": "grain",
+          "label": "Heavy Grain",
+          "grainAmount": 0.40,
+          "grainSize": 0.35
+        }
+      ]
+    },
+    {
+      "id": "cross-process",
+      "name": "Cross Process",
+      "category": "creative",
+      "description": "Colour-shifted tones mimicking film developed in the wrong chemistry — unpredictable and vivid.",
+      "why": "Happy accidents make the best art. Cross-processing breaks the rules of colour to create something electric and alive.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Cross Base",
+          "adjustContrast": 1.18,
+          "adjustSaturation": 1.10,
+          "adjustVibrancy": 0.15,
+          "adjustHighlights": -0.08,
+          "adjustShadows": 0.05,
+          "adjustBlackPoint": 0.05
+        },
+        {
+          "action": "curves",
+          "label": "Colour Shift",
+          "curveChannels": [
+            [0, 0.03, 0.5, 0.52, 1, 0.97],
+            [0, 0.02, 0.25, 0.22, 0.75, 0.80, 1, 1],
+            [0, 0.05, 0.25, 0.28, 0.75, 0.73, 1, 0.95],
+            [0, 0, 0.25, 0.28, 0.75, 0.78, 1, 1]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Cross Palette",
+          "hslHue": [0.02, 0.02, -0.03, 0.05, 0.03, -0.03, 0, 0],
+          "hslSaturation": [0.05, 0.05, 0.05, 0.10, 0.05, 0, -0.05, 0],
+          "hslLuminance": [0, 0, 0, 0.05, 0, -0.03, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Green/Amber",
+          "gradingShadowHue": 165,
+          "gradingShadowSat": 0.20,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 40,
+          "gradingHighlightSat": 0.18,
+          "gradingHighlightBalance": 0.68,
+          "gradingBlending": 0.45
+        },
+        {
+          "action": "vignette",
+          "label": "Lomo Vignette",
+          "vignetteIntensity": 0.45,
+          "vignetteRadius": 0.65,
+          "vignetteFeather": 0.55
+        }
+      ]
+    },
+    {
+      "id": "lifestyle-natural",
+      "name": "Lifestyle Natural",
+      "category": "portrait",
+      "description": "Clean, punchy warmth with truthful skin and muted backgrounds — the modern family photographer's signature.",
+      "why": "Real life deserves clean colour and honest skin. Warm where it matters, muted where it doesn't, punchy everywhere.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Clean Warm Base",
+          "adjustContrast": 1.06,
+          "adjustSaturation": 0.93,
+          "adjustVibrancy": 0.08,
+          "adjustWarmth": 0.05,
+          "adjustHighlights": -0.08,
+          "adjustShadows": 0.08,
+          "adjustBrilliance": 0.06,
+          "adjustClarity": 0.03
+        },
+        {
+          "action": "curves",
+          "label": "Subtle Matte",
+          "curveChannels": [
+            [0, 0.03, 0.25, 0.23, 0.5, 0.51, 0.75, 0.77, 1, 0.98],
+            [0, 0.01, 0.5, 0.51, 1, 1],
+            [0, 0, 1, 1],
+            [0, 0, 0.5, 0.48, 1, 0.97]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Truthful Skin",
+          "hslHue": [0, 0.01, 0, 0.02, 0, 0, 0, 0],
+          "hslSaturation": [0.03, 0.05, 0, -0.08, -0.06, -0.06, -0.04, 0],
+          "hslLuminance": [0, 0.04, 0, 0.03, 0, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Warm Cream",
+          "gradingShadowHue": 35,
+          "gradingShadowSat": 0.06,
+          "gradingShadowBalance": 0.28,
+          "gradingHighlightHue": 42,
+          "gradingHighlightSat": 0.04,
+          "gradingHighlightBalance": 0.70,
+          "gradingBlending": 0.55
+        },
+        {
+          "action": "grain",
+          "label": "Subtle Texture",
+          "grainAmount": 0.10,
+          "grainSize": 0.25
+        }
+      ]
+    },
+    {
+      "id": "lifestyle-moody",
+      "name": "Lifestyle Moody",
+      "category": "portrait",
+      "description": "Rich, warm tones with gentle vignette and muted backgrounds — intimate low-light family moments.",
+      "why": "Not every beautiful moment is bright. This preset finds warmth in darkness and tenderness in shadow.",
+      "steps": [
+        {
+          "action": "adjust",
+          "label": "Rich Warm Base",
+          "adjustExposure": -0.05,
+          "adjustContrast": 1.10,
+          "adjustSaturation": 0.90,
+          "adjustVibrancy": 0.05,
+          "adjustWarmth": 0.06,
+          "adjustHighlights": -0.10,
+          "adjustShadows": 0.06,
+          "adjustBlackPoint": 0.05,
+          "adjustBrilliance": 0.05,
+          "adjustClarity": 0.05
+        },
+        {
+          "action": "curves",
+          "label": "Rich Tone",
+          "curveChannels": [
+            [0, 0.03, 0.25, 0.21, 0.5, 0.50, 0.75, 0.77, 1, 0.97],
+            [0, 0.01, 0.5, 0.51, 1, 1],
+            [0, 0, 1, 0.99],
+            [0, 0, 0.5, 0.48, 1, 0.96]
+          ]
+        },
+        {
+          "action": "hslMixer",
+          "label": "Muted Warmth",
+          "hslHue": [0, 0.01, 0, 0.03, 0, 0, 0, 0],
+          "hslSaturation": [0.03, 0.05, 0, -0.12, -0.08, -0.08, -0.06, -0.03],
+          "hslLuminance": [0, 0.03, 0, 0.02, 0, 0, 0, 0]
+        },
+        {
+          "action": "colorGrading",
+          "label": "Brown/Cream",
+          "gradingShadowHue": 30,
+          "gradingShadowSat": 0.08,
+          "gradingShadowBalance": 0.30,
+          "gradingHighlightHue": 40,
+          "gradingHighlightSat": 0.05,
+          "gradingHighlightBalance": 0.68,
+          "gradingBlending": 0.50
+        },
+        {
+          "action": "vignette",
+          "label": "Gentle Vignette",
+          "vignetteIntensity": 0.30,
+          "vignetteRadius": 0.75,
+          "vignetteFeather": 0.55
+        },
+        {
+          "action": "grain",
+          "label": "Film Texture",
+          "grainAmount": 0.12,
+          "grainSize": 0.25
+        }
+      ]
+    },
+    {
+      "id": "cool-cinematic",
+      "name": "Cool Cinematic",
+      "category": "cinematic",
+      "description": "Cool blue-shifted cinematic grade with desaturated tones and lifted shadows.",
+      "why": "Emulates a cinematic color grade popular in fashion and editorial photography — cool shadows, warm face highlights, and a slightly desaturated palette that draws focus to the subject.",
+      "steps": [
+        {
+          "action": "curves",
+          "label": "Tone Curves",
+          "curveChannels": [
+            [0, 0, 1, 1],
+            [0, 0.0863, 0.04, 0.1027, 0.08, 0.1271, 0.15, 0.2127, 0.25, 0.3657, 0.375, 0.4936, 0.5, 0.6411, 0.625, 0.7793, 0.75, 0.8348, 0.875, 0.9113, 1.0, 0.9633],
+            [0, 0.0784, 0.04, 0.1027, 0.08, 0.1365, 0.15, 0.251, 0.25, 0.3922, 0.375, 0.5359, 0.5, 0.7177, 0.625, 0.8272, 0.75, 0.8723, 0.875, 0.8991, 1.0, 0.9082],
+            [0, 0.1098, 0.04, 0.1459, 0.08, 0.2306, 0.15, 0.3931, 0.25, 0.549, 0.375, 0.7135, 0.5, 0.8241, 0.625, 0.862, 0.75, 0.9449, 0.875, 0.9541, 1.0, 0.9602]
+          ]
+        },
+        {
+          "action": "sharpen",
+          "label": "Sharpen",
+          "sharpenAmount": 1.30,
+          "sharpenRadius": 0.5
+        }
+      ]
+    }
+  ]
+}
